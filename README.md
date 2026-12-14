@@ -31,7 +31,6 @@
 - **01 — ETL/ELT Finance Pipeline** (Python, SQL, PostgreSQL, Docker, Great Expectations) — 100,000 financial transactions over 24 months with data-quality gates; bad rows quarantined, never silently loaded. 9 pytest tests.
 - **02 — PySpark + Delta Lake Medallion Pipeline** (PySpark, Delta Lake, Bronze → Silver → Gold) — 100,000 rows through Bronze/Silver/Gold with 8 quality-gate checks passing; Gold total matches Project 1 exactly.
 - **03 — dbt + Airflow Orchestration** (dbt, Airflow, DuckDB) — scheduled dbt models over 100,000 transactions with ~1.5% bad rows; dbt build 15/15 tests passing, daily Airflow DAG.
-- Coming next: healthcare claims (ADF/Databricks), AWS Glue/Athena/Redshift, Kafka streaming.
 
 ---
 
@@ -51,16 +50,20 @@
 
 ---
 
-## 🔜 Coming Next
+## ✅ Completed Projects
 
-- **Healthcare Claims Pipeline** — Azure Data Factory / Databricks on synthetic Epic-like data
-- **AWS Analytics Warehouse** — Glue / Athena / Redshift
-- **Kafka Streaming** — real-time event pipeline
+- **04 — [Hospital Price Transparency](https://github.com/adhocpra/Data-Engineering-Projects/tree/main/04-hospital-price-transparency)** — Airflow + dbt + PostgreSQL pipeline for hospital charge data and price-variation marts
+- **05 — [Snowflake Healthcare Claims Medallion](https://github.com/adhocpra/Data-Engineering-Projects/tree/main/05-snowflake-medallion)** — Snowflake + dbt bronze/silver/gold claims model with SCD Type 2, row access policies, and data masking
+- **06 — [Kafka + Spark Structured Streaming](https://github.com/adhocpra/Data-Engineering-Projects/tree/main/06-kafka-streaming)** — Kafka/Redpanda + Spark + Delta Lake streaming with watermarks, deduplication, and exactly-once writes
+- **07 — [Terraform AWS Data Pipeline](https://github.com/adhocpra/Data-Engineering-Projects/tree/main/07-terraform-aws-pipeline)** — Terraform-provisioned S3, Glue, Athena, and Step Functions ELT pipeline with IAM-scoped roles
+- **08 — [Microsoft Fabric Lakehouse](https://github.com/adhocpra/Data-Engineering-Projects/tree/main/08-fabric-lakehouse)** — Fabric + OneLake medallion lakehouse with Spark notebooks, Dataflows Gen2, and a Direct Lake semantic model
+- **09 — [BigQuery + dbt Medallion](https://github.com/adhocpra/Data-Engineering-Projects/tree/main/09-bigquery-medallion)** — BigQuery + dbt partitioned and clustered warehouse with incremental models and dbt tests
+- **10 — [Vector Search / RAG Knowledge Base](https://github.com/adhocpra/Data-Engineering-Projects/tree/main/10-vector-rag)** — pgvector + embeddings for hybrid semantic and keyword retrieval behind a small query API
 
 ## 📫 Connect
 
 | | |
 |--|--|
 | 🌐 Portfolio | [adhocpra.github.io](https://adhocpra.github.io) |
-| 💼 LinkedIn | [in/pravatadhikari](https://linkedin.com/in/pravatadhikari) |
+| 💼 LinkedIn | [in/pravatadhikari](https://www.linkedin.com/in/pravatadhikari) |
 | ✉️ Email | pravatadhikari10@gmail.com |
